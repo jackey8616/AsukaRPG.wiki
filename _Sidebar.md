@@ -1,3 +1,3 @@
-- Configuration
-  - Asuka
-  - Kycraft
+- [Configuration](https://github.com/jackey8616/AsukaRPG/wiki/Configuration)
+  - [Asuka (Official)](https://github.com/jackey8616/AsukaRPG/wiki/Configuration:-Asuka)
+  - [Kycraft support](https://github.com/jackey8616/AsukaRPG/wiki/Configuration:-Kycraft)
