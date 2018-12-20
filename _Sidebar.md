@@ -1,2 +1,2 @@
 - [Configuration](https://github.com/jackey8616/AsukaRPG/wiki/Configuration)
-  - Items(https://github.com/jackey8616/AsukaRPG/wiki/Configuration:-Items)
+  - [Items](https://github.com/jackey8616/AsukaRPG/wiki/Configuration:-Items)
