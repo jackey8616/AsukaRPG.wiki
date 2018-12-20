@@ -5,17 +5,55 @@ Be advised that using `Kycraft` format `may not` support some features.
 So if you encountered any issue like that, make sure you do using `Asuka` format.  
 
 # Basic Structure
-A very basic configuration of an item is like below.
-## Asuka
+The following instruction is base on `Asuka`, if `Kycraft` is support it.  
+It will also show out.
+
+## Tree structure
 ```yml
+# AsukaRPG
 AsukaRPG:
-  ItemAsukaTestKey: # <-- ItemKey name is required.
-    DisplayName: ItemAsukaTestName # <-- 
-    ItemID: stone:0
-    ItemRecipe:
-    - stone:0 ItemAsukaTestName
+  [Here_Is_Unique_ItemKey]:
+    [Key_A]: [Value_A]
+    [Key_B]: [Value_B]
+    ...
+    [Key_N]: [Value_N]
+  [Here_Is_Unique_ItemKey_2]:
+    [Key_A]: [Value_A]
+    [Key_B]: [Value_B]
+    ...
+    [Key_N]: [Value_N]
+# Kycraft
+CustomCrafterEx:
+  [Here_Is_DisplayName]:
+    [Key_A]: [Value_A]
+    [Key_B]: [Value_B]
+    ...
+    [Key_N]: [Value_N]
+  [Here_Is_DisplayName_2]:
+    [Key_A]: [Value_A]
+    [Key_B]: [Value_B]
+    ...
+    [Key_N]: [Value_N]
+```
+## ItemKey (Required)
+This is a unique key name for plugin to recognize it in game.
+It's `required` field must have value,  
+or plugin will throw out `ItemConfigException` to abort this config to load into memory.  
+`Asuka` ItemKey is already define under node `AsukaRPG`.  
+`Kycraft` ItemKey is define under node `CustomCrafterEx` with `ItemDisplayName` key.  
+
+## DisplayName (Asuka Optional, Kycraft Required)
+This is a string support color character [`§`](https://minecraft.gamepedia.com/Formatting_codes) shows in game.
+`Asuka` defined under node `AsukaRPG` with `DisplayName` key.  
+`Kycraft` is already defined under node `CustomCrafterEx`.  
+
+## ItemID (Required)
+This is a string to define a item's icon and material in game.
+Support item name string (ex. stone or lather_helmet) or direct id (and sub id if needed).
+```yml
+  ItemID: 'stone:0'
+  ItemID: '1'
+  ItemID: '1:1'
 ```
 
-## Kycraft
-```yml
-```
+## ItemRecipe (Optional)
