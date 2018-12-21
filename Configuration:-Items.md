@@ -64,5 +64,25 @@ Be noticed that `Kycraft` item color only work on `LEATHER_[HELMET/CHESTPLATE/LE
 ```
 
 ## ItemColor (Optional)
+This key only effect at `Asuka` config with colorable items.
+Like `LEATHER` or `WOOL`.
+```yml
+  Colors:
+    R: 0-255
+    G: 0-255
+    B: 0-255
+```
 
 ## ItemRecipe (Optional)
+This is craft recipe of item.
+You can only make one recipe for certain item.
+
+### Asuka
+```yml
+  ItemRecipe:
+  - 
+```
+### Kycraft
+Under `Kycraft` is called `Materials`.
+```yml
+```
