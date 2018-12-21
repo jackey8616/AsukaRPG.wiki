@@ -49,11 +49,19 @@ This is a string support color character [`§`](https://minecraft.gamepedia.com/
 
 ## ItemID (Required)
 This is a string to define a item's icon and material in game.
-Support item name string (ex. stone or lather_helmet) or direct id (and sub id if needed).
+Support item name string (ex. stone or leather_helmet) or direct id (and sub id if needed).
 ```yml
   ItemID: 'stone:0'
   ItemID: '1'
   ItemID: '1:1'
 ```
+### About Color
+`Asuka` has it's [own key(ItemColor)]() to define item color like leather or wool.  
+But `Kycraft` define color with ItemID.  
+Be noticed that `Kycraft` item color only work on `LEATHER_[HELMET/CHESTPLATE/LEGGING/BOOTS]`  
+```yml
+  ItemID: 'id:color_R,color_G,color_B'
+```
+
 
 ## ItemRecipe (Optional)
