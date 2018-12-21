@@ -56,7 +56,7 @@ Support item name string (ex. stone or leather_helmet) or direct id (and sub id 
   ItemID: '1:1'
 ```
 ### About Color
-`Asuka` has it's [own key(ItemColor)]() to define item color like leather or wool.  
+`Asuka` has it's [own key(ItemColor)](https://github.com/jackey8616/AsukaRPG/wiki/Configuration:-Items#itemcolor-optional) to define item color like leather or wool.  
 But `Kycraft` define color with ItemID.  
 Be noticed that `Kycraft` item color only work on `LEATHER_[HELMET/CHESTPLATE/LEGGING/BOOTS]`  
 ```yml
