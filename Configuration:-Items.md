@@ -46,6 +46,8 @@ or plugin will throw out `ItemConfigException` to abort this config to load into
 This is a string support color character [`§`](https://minecraft.gamepedia.com/Formatting_codes) shows in game.
 `Asuka` defined under node `AsukaRPG` with `DisplayName` key.  
 `Kycraft` is already defined under node `CustomCrafterEx`.  
+Be noticed that, under `Kycraft` config, this is key should also contain a unique value.  
+If you provide duplicated value in same config file, plugin may not produce the right item.
 
 ## ItemID (Required)
 This is a string to define a item's icon and material in game.
