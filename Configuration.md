@@ -1,5 +1,12 @@
-# System
-
-
-# Items
-AsukaRPG have two different configuration setup format for items.
+# File Structure
+```
+└ plugins
+   └ AsukaRPG
+      ├ config.yml
+      └ item
+         ├ another_inner_folder
+         │  ├ itemA.yml
+         │  └ itemB.yml
+         ├ itemAAA.yml
+         └ itemBBB.yml
+```
