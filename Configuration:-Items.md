@@ -63,5 +63,6 @@ Be noticed that `Kycraft` item color only work on `LEATHER_[HELMET/CHESTPLATE/LE
   ItemID: 'id:color_R,color_G,color_B'
 ```
 
+## ItemColor (Optional)
 
 ## ItemRecipe (Optional)
